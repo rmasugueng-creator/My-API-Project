@@ -8,7 +8,7 @@ let allRates = [];
 async function fetchRates() {
     try {
         errorMessage.textContent = "";
-        const response = await fetch('https://exchangerate-api.com{API_KEY}/latest/USD');
+        const response = await fetch(`https://exchangerate-api.com{API_KEY}/latest/USD`);
         if (!response.ok) {
             throw new Error("Error connecting to the API. Check your API key");
         }
