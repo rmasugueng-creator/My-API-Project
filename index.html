@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Currency Converter</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Currency Converter</h1>
+            <p>Compare global exchange rates in real-time</p>
+        </header>
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Search a currency">
+            <select id="filterSelect">
+                <option value="all">All Currencies</option>
+                <option value="strong">Strong Currencies</option>
+                <option value="weak">Weak Currencies</option>
+            </select>
+            <select id="sortSelect">
+                <option value="az">Sort A-A</option>
+                <option value="asc">Sort Low-High</option>
+                <option value="desc">Sort High-Low</option>
+            </select>
+        </div>
+        <div id="errorMessage" class="error"></div>
+        <div id="ratesContainer" class="grid"></div>
+        <script src="config.js"></script>
+        <script src="app.js"></script>
+    </body>
+</html>
