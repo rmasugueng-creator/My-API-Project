@@ -31,4 +31,4 @@ The system is designed to be deployed behind a load balancer (`7366-lb-01` / `35
 - **API Used:** [ExchangeRate-API](https://exchangerate-api.com) — Official documentation: [https://exchangerate-api.com/docs/overview](https://exchangerate-api.com/docs/overview)
 - **Technologies:** HTML5, CSS3, JavaScript (ES6+ Fetch API).
 ## Demonstration Video
-- **Link to the demo video:** INSERT_YOUR_VIDEO_LINK_HERE
+- **Link to the demo video:** https://drive.google.com/file/d/12N-Ljvy7YmPTgQfMCZp6sCZjyCd4chVA/view?usp=sharing
